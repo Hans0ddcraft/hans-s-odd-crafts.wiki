@@ -1,1 +1,0 @@
-The Fake Hacking File is a file I wrote in python for a friend that is supposed to be used to play harmless tricks on friends by making it appear that you are hacking from your command line or terminal. I started the project in September 2018 and finished it pretty quick after as it is not very complicated. Enjoy!
