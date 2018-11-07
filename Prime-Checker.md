@@ -1,4 +1,4 @@
-Prime Checker is a simple python program that returns the number of prime numbers leading up to a number and what they are. This program does not include 0, 1, or 2 in the prime number count since computer programs don't usually include those numbers. The program will return the number of primes as an integer and the list of primes as a list. This program comes with a .bat file that will run the program, when you double click it, in Windows Command Prompt.
+Prime Checker is a simple python program that returns the number of prime numbers leading up to a number and what they are. This program does not include 0, 1, or 2 in the prime number count since computer programs don't usually include those numbers. The program will return the number of primes as an integer and the list of primes as a list.
 
 Example:
 Input:
